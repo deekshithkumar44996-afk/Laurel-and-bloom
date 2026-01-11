@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laurel & Gloom</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fafafa;
+      color: #111;
+    }
+
+    header {
+      padding: 2.5rem 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+    }
+
+    nav a {
+      margin-left: 2rem;
+      text-decoration: none;
+      color: #111;
+      font-size: 0.9rem;
+    }
+
+    .hero {
+      height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 10%;
+    }
+
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 5rem 10%;
+    }
+
+    section h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .product-card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .product-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 0;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Laurel & Gloom</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Collection</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Quiet Luxury, Thoughtfully Made</h2>
+    <p>
+      Discover handcrafted florals and timeless jewellery designed to feel personal,
+      elegant, and lasting.
+    </p>
+  </section>
+
+  <section>
+    <h3>Our Collection</h3>
+
+    <div class="products">
+
+      <!-- Flower Product -->
+      <div class="product-card">
+        <img src="images/flower.jpg" alt="Flower">
+        <h4>Flower</h4>
+        <p>Price: ₹150</p>
+      </div>
+
+      <!-- Bracelet Product -->
+      <div class="product-card">
+        <img src="images/bracelet.jpg" alt="Bracelet Jewellery">
+        <h4>Bracelet Jewellery</h4>
+        <p>Price: ₹300</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Laurel & Gloom. All rights reserved.
+  </footer>
+
+</body>
+</html>
